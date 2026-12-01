@@ -8,6 +8,7 @@
 
 I’m Neil Rego, a final-year Computer Science (Artificial Intelligence) student at KLE Technological University. I enjoy building scalable backend systems, full-stack web applications, and applying machine learning to solve real-world problems. I primarily work with Java, Spring Boot, React, PostgreSQL, and Python, and I'm always looking to improve my software engineering and problem-solving skills.<br><br>💻 Backend & Core Languages: Java, Spring Boot, Python, JavaScript<br><br>🌐 Frontend: React, HTML, CSS<br><br>🗄️ Databases: PostgreSQL<br><br>🤖 Machine Learning: Scikit-learn, Pandas<br><br>🛠️ Tools: Git, GitHub, Postman, Overleaf<br><br>🚀 Currently: Building full-stack applications, practicing DSA, and preparing for Software Engineer roles.
 
+Portfolio : https://neilnr7.github.io/Neil-Rego-Portfolio/
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/neil-rego) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:neilrego3@gmail.com) 
